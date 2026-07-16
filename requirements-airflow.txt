@@ -1,0 +1,9 @@
+# Install these on top of requirements.txt only if you want to run
+# this pipeline on a schedule via Airflow, instead of just `python main.py`.
+#
+#   pip install -r requirements.txt
+#   pip install -r requirements-airflow.txt
+#
+# Note: Airflow 2.9.3 requires Python 3.8-3.12 (not yet compatible with 3.13+).
+
+apache-airflow==2.9.3
